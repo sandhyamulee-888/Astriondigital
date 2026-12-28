@@ -116,7 +116,7 @@ export default function Footer() {
         {/* Bottom Legal & Copyright Tier */}
         <div className="footer-bottom-tier">
           <p className="copyright-text">
-            &copy; 2026 Astrion Digital. All rights reserved.
+            &copy; 2027 Astrion Digital. All rights reserved.
           </p>
 
           <ul className="legal-links">
